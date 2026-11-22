@@ -1,0 +1,251 @@
+:root {
+    color-scheme: light;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #29231f;
+    background: #fffaf4;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    margin: 0;
+    background:
+        radial-gradient(ellipse at top left, #fff0dd 0, transparent 38rem),
+        #fffaf4;
+}
+
+.page {
+    width: min(1200px, calc(100% - 48px));
+    margin: 0 auto;
+    padding: 64px 0 72px;
+}
+
+.page-header {
+    margin-bottom: 32px;
+}
+
+.eyebrow,
+.category,
+.mascot-tag {
+    color: #a64b34;
+    font-size: 0.75rem;
+    font-weight: 750;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 8px;
+    font-size: clamp(2.2rem, 5vw, 3.25rem);
+    letter-spacing: -0.045em;
+    line-height: 1.05;
+}
+
+.intro {
+    margin-bottom: 0;
+    color: #756b64;
+    font-size: 1.05rem;
+}
+
+.menu-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    align-items: start;
+    gap: 24px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.menu-card,
+.mascot-card {
+    overflow: hidden;
+    border: 1px solid #f0e5da;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 10px 28px rgb(75 47 28 / 7%);
+}
+
+.menu-card {
+    min-width: 0;
+}
+
+.menu-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background: #f6eee6;
+}
+
+.card-content {
+    padding: 18px;
+}
+
+.category {
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+}
+
+.card-content h2 {
+    margin: 6px 0 8px;
+    font-size: 1.25rem;
+    letter-spacing: -0.025em;
+}
+
+.card-content p,
+.mascot-card p {
+    color: #756b64;
+    font-size: 0.9rem;
+    line-height: 1.55;
+}
+
+.card-content p {
+    min-height: 44px;
+    margin-bottom: 18px;
+}
+
+.card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 14px;
+    border-top: 1px solid #f2ebe5;
+}
+
+.price {
+    font-size: 1rem;
+    font-weight: 750;
+}
+
+.rating {
+    color: #d78a27;
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+}
+
+.mascot-card {
+    padding: 20px;
+    text-align: center;
+    background: #fff1e5;
+}
+
+.mascot-tag {
+    display: inline-block;
+    margin-bottom: 14px;
+    font-size: 0.65rem;
+}
+
+.mascot-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    margin: 0 auto 18px;
+    border-radius: 14px;
+    object-fit: cover;
+    background: #f7dfca;
+}
+
+.mascot-card h2 {
+    margin-bottom: 8px;
+    font-size: 1.4rem;
+}
+
+.mascot-card p {
+    margin-bottom: 16px;
+    font-size: 0.88rem;
+}
+
+.mascot-note {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 999px;
+    color: #8d432f;
+    background: #ffe1ca;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+@media (max-width: 1000px) {
+    .menu-layout {
+        grid-template-columns: minmax(0, 1fr) 220px;
+        gap: 16px;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 680px) {
+    .page {
+        width: min(100% - 32px, 480px);
+        padding: 40px 0;
+    }
+
+    .menu-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-content p {
+        min-height: 0;
+    }
+
+    .mascot-card {
+        display: grid;
+        grid-template-columns: 110px 1fr;
+        align-items: center;
+        column-gap: 16px;
+        text-align: left;
+    }
+
+    .mascot-tag,
+    .mascot-card h2,
+    .mascot-card p,
+    .mascot-note {
+        grid-column: 2;
+    }
+
+    .mascot-tag {
+        margin-bottom: 4px;
+    }
+
+    .mascot-image {
+        grid-column: 1;
+        grid-row: 1 / span 4;
+        margin: 0;
+    }
+
+    .mascot-card h2,
+    .mascot-card p {
+        margin-bottom: 8px;
+    }
+
+    .mascot-note {
+        justify-self: start;
+    }
+}
